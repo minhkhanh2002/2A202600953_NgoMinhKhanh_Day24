@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vault_key
+reports/
+lab24_submission.zip
+data/raw/
+test_secret.py
